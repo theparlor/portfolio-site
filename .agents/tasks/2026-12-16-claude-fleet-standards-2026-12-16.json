@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../portfolio-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "e21b3f3",
+  "objective": "Close the fleet bar gaps of 2026-12-16: root CONTEXT.md with the product class declaration (CTX-1, STD-1), three handoffs filled and filled handoffs made mandatory (CTX-3), a page lint with its tests as a pre-land gate (TST-1 partial), and the README em dash removed (STD-2)",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md",
+    "tools",
+    ".gitignore",
+    ".agents/repository-policy.json",
+    ".agents/handoffs"
+  ],
+  "started": "2026-12-16T12:45:22-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:51:35-05:00"
+}

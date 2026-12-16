@@ -5,5 +5,10 @@
   "generator_maps": [],
   "non_durable_path_literals": ["/private/tmp/claude-", "/tmp/claude-"],
   "non_durable_path_scan_suffixes": [".py", ".sh", ".json", ".yaml", ".yml", ".toml", ".cfg", ".ini"],
-  "ask_paths": []
+  "ask_paths": [],
+  "pre_land": [
+    {"name": "page lint (noindex tag, robots.txt, banned glyphs)", "run": ["{python}", "-B", "tools/page_lint.py"], "timeout_s": 30},
+    {"name": "page lint tests", "run": ["{python}", "-B", "-m", "unittest", "discover", "-s", "tools", "-p", "test_*.py"], "timeout_s": 120}
+  ],
+  "handoff": {"enforce": true}
 }

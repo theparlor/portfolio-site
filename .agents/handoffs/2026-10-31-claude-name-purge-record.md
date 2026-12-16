@@ -6,15 +6,16 @@
 - Worktree and branch: `../portfolio-site-wt-2026-10-31-name-purge-record`, `agent/claude/2026-10-31-name-purge-record`
 - Base and head commits: base `ed3d5e6`; head recorded at merge.
 - Owned paths: `.intent/retirements`, `.agents/handoffs`
-- Changed paths:
-- Canonical inputs:
-- Generated outputs:
-- External reads:
+- Changed paths: `.intent/retirements/RET-2026-10-31-name-purge.md` (new, 74 lines), `.intent/retirements/LEDGER.md` (one row added), both in commit `9f9027a`. (This field and the blank ones below were filled on 2026-12-16 from that commit and from the manifest; the session left them blank.)
+- Canonical inputs: not recorded by the session. The review section below and the manifest name the instruction of 2026-10-31 that the record rests on.
+- Generated outputs: none
+- External reads: not recorded by the session.
 - External writes: none (the force-push and the PR merges were done before this session, by purge-one.sh and merge-prs.sh; see the manifest)
-- Checks and results:
-- Decisions made:
-- Unresolved risks or decisions:
-- Safest next action:
+- Checks and results: not recorded by the session beyond what the manifest states: the bundle of the earlier history passed `git bundle verify` on 2026-10-31, and its sha256 is in the manifest and in the review section below.
+- Decisions made: Read from the commit and the manifest, not from the session's own words. (1) The rewrite of this public repo's history is recorded as a retirement: one manifest and one ledger row, with the bundle that still holds the earlier history, so nothing is lost. (2) The count rule for large content changes was answered with a review section in this handoff instead of splitting the work to stay under the count.
+- Unresolved risks or decisions: none recorded.
+- Signal: none, this is a record filled after the fact; the decision it describes is already held in full by the manifest `.intent/retirements/RET-2026-10-31-name-purge.md` and its ledger row.
+- Safest next action: none. To recover the earlier history, use the command in the manifest.
 
 <!-- kf11:start -->
 ## KF-11 review: a content change over the threshold
